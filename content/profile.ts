@@ -25,7 +25,7 @@ export const profile = {
   },
   rotatingWords: ["scale.", "stay up.", "cost less.", "go 115× faster.", "survive 3am."],
   summary:
-    "Senior software engineer who designs, builds and runs production systems end to end, from AWS infrastructure and CI/CD to Node.js/TypeScript backends (NestJS, PostgreSQL, MongoDB, Redis, BullMQ, SQS/SNS) and React/Next.js frontends. I currently lead a 14-person engineering team across Egypt and India, build a healthcare-AI transcription platform, and I'm founding a salon & barber booking startup.",
+    "Senior software engineer who designs, builds and runs production systems end to end, from AWS infrastructure and CI/CD to Node.js/TypeScript backends (NestJS, PostgreSQL, MongoDB, Redis, BullMQ, SQS/SNS) and React/Next.js frontends. I currently lead a 14-person engineering team across Egypt and India, recently built across a healthcare-AI clinical documentation platform, and I'm founding a salon & barber booking startup.",
 };
 
 export type Metric = { value: number; prefix?: string; suffix: string; label: string; note: string; where: string; decimals?: number; display?: string };
@@ -124,7 +124,7 @@ export const experience = [
   {
     role: "Senior Software Engineer",
     company: "Nuxera",
-    period: "Aug 2026 – Present",
+    period: "Aug – Dec 2026",
     type: "Contract · Remote (KSA)",
     domain: "Medical transcription & clinical documentation (CDI) platform",
     stack: ["Next.js", "NestJS", "PostgreSQL", "Redis", "BullMQ"],
@@ -619,6 +619,21 @@ export const recommendations = [
     image: "/letters/solid-ground-recommendation.jpg",
     thumb: "/letters/solid-ground-recommendation-thumb.jpg",
   },
+  {
+    quote:
+      "In four months Ziad contributed to five of our codebases, using TypeScript, React, Next.js, Electron and Node.js, which shows how quickly he picks up unfamiliar code.",
+    more: [
+      "Much of his work touched security and privacy, where care matters, and he handled it well.",
+      "I recommend him without reservation for a full-stack or product engineering role.",
+    ],
+    name: "Asad Khan",
+    title: "Chief Technology Officer",
+    company: "Nuxera AI",
+    context: "Full-Stack Engineer · Aug – Dec 2026",
+    letter: "/letters/nuxera-recommendation.pdf",
+    image: "/letters/nuxera-recommendation.jpg",
+    thumb: "/letters/nuxera-recommendation-thumb.jpg",
+  },
 ];
 
 export type AchievementCat = "performance" | "reliability" | "security" | "cloud" | "builds" | "leadership" | "awards";
@@ -688,6 +703,7 @@ export const achievements: { cat: AchievementCat; value: string; text: string; o
   { cat: "builds", value: "Retool → own", text: "replaced Retool with a custom internal dashboard", org: "Botit" },
   { cat: "leadership", value: "14 engineers", text: "led as Project Lead across Egypt and India, across time zones", org: "Proven Solution", top: true },
   { cat: "leadership", value: "Hiring", text: "led the engineering interview process", org: "Botit" },
+  { cat: "leadership", value: "Recommended", text: "by the CTO of Nuxera AI: 5 codebases in 4 months, careful security and privacy work (letter on this site)", org: "Nuxera" },
   { cat: "leadership", value: "Recommended", text: "by the CEO for platform engineering and team leadership (letter on this site)", org: "Solid Ground" },
   { cat: "leadership", value: "Playbook", text: "wrote the engineering playbook adopted across the codebase", org: "Solid Ground" },
   { cat: "leadership", value: "Runbook", text: "wrote the deployment & operations runbook", org: "Proven Solution" },

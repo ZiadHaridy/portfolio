@@ -6,9 +6,9 @@ import { SectionLabel } from "./ui/SectionLabel";
 export function Recommendation() {
   return (
     <section id="recommendations" className="px-5 py-20 sm:px-10 sm:py-24 lg:px-14">
-      <SectionLabel tilt={5}>Recommendation</SectionLabel>
-      {recommendations.map((r) => (
-        <Reveal key={r.name} className="mt-12">
+      <SectionLabel tilt={5}>Recommendations</SectionLabel>
+      {recommendations.map((r, i) => (
+        <Reveal key={r.name} className={i === 0 ? "mt-12" : "mt-4"}>
           <figure className="relative grid grid-cols-1 gap-8 overflow-hidden rounded-[32px] bg-night p-6 text-white sm:p-10 lg:grid-cols-[1fr_auto] lg:gap-14">
             <div className="dot-grid-night pointer-events-none absolute inset-0 opacity-60" />
             <div className="relative flex flex-col">
