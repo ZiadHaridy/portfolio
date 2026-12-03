@@ -122,7 +122,7 @@ export const experience = [
     stack: ["Java", "Spring Boot", "Spring Cloud", "MySQL", "React", "Docker", "AWS"],
   },
   {
-    role: "Senior Software Engineer",
+    role: "Full-Stack Engineer",
     company: "Nuxera",
     period: "Aug – Dec 2026",
     type: "Contract · Remote (KSA)",
